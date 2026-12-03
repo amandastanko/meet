@@ -5,10 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Staff</title>
 <style>
+  html, body {
+    background: transparent;
+  }
   body {
     margin: 0;
     padding: 40px 20px;
-    background: #fff;
     font-family: "Barlow", "Helvetica Neue", Arial, sans-serif;
     color: #2b2b2b;
   }
@@ -21,6 +23,17 @@
   }
   .person {
     text-align: center;
+    padding: 16px 12px 20px;
+    border-radius: 12px;
+    background: transparent;
+    position: relative;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  }
+  .person:hover {
+    transform: scale(1.08);
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+    z-index: 2;
   }
   .person img {
     width: 170px;
